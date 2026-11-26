@@ -3,10 +3,11 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "main": "server.js",
   "description": "Express + MongoDB API for the Employee Management & Payroll System.",
   "scripts": {
-    "dev": "nodemon src/index.js",
-    "start": "node src/index.js",
+    "dev": "nodemon server.js",
+    "start": "node server.js",
     "seed": "node src/seed.js"
   },
   "dependencies": {
